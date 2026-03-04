@@ -51,12 +51,12 @@ const stats = [
 
 export function WhyUsSection() {
   return (
-    <section id="preco-my" className="py-16 sm:py-20 lg:py-24 bg-background scroll-mt-20 overflow-hidden">
+    <section id="preco-amg" className="py-16 sm:py-20 lg:py-24 bg-background scroll-mt-20 overflow-hidden">
       <div className="container mx-auto px-4 sm:px-6 lg:px-8">
         {/* Section Header */}
         <div className="text-center mb-10 sm:mb-12 lg:mb-16">
           <span className="text-primary font-medium text-sm uppercase tracking-wider">
-            Prečo práve my
+            Prečo AMG
           </span>
           <h2 
             className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold text-foreground mt-3 sm:mt-4 mb-4 sm:mb-6 px-2"
@@ -171,9 +171,9 @@ export function WhyUsSection() {
                 </Link>
               </Button>
               <Button asChild variant="outline" size="lg" className="rounded-xl w-full sm:w-auto touch-manipulation min-h-[48px]">
-                <Link href="tel:+421903123456" className="flex items-center gap-2">
+                <Link href="tel:+421905583407" className="flex items-center gap-2">
                   <Phone className="w-4 h-4" />
-                  +421 903 123 456
+                  +421 905 583 407
                 </Link>
               </Button>
             </div>

@@ -1,5 +1,6 @@
 import { Header } from "@/components/header"
 import { HeroSection } from "@/components/hero-section"
+import { AboutSection } from "@/components/about-section"
 import { StatsSection } from "@/components/stats-section"
 import { CalculatorSection } from "@/components/calculator-section"
 import { ProcessSection } from "@/components/process-section"
@@ -17,6 +18,7 @@ export default function HomePage() {
     <main className="min-h-screen bg-background">
       <Header />
       <HeroSection />
+      <AboutSection />
       <StatsSection />
       <CalculatorSection />
       <ProcessSection />

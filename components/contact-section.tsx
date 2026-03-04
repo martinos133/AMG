@@ -14,8 +14,8 @@ const contactInfo = [
   {
     icon: Phone,
     label: "Telefón",
-    value: "+421 905 123 456",
-    href: "tel:+421905123456",
+    value: "+421 905 583 407",
+    href: "tel:+421905583407",
   },
   {
     icon: Mail,
@@ -247,7 +247,7 @@ export function ContactSection() {
                 size="lg"
                 className="rounded-xl border-primary text-primary hover:bg-primary hover:text-primary-foreground w-full sm:w-auto touch-manipulation min-h-[44px]"
               >
-                <a href="tel:+421905123456">
+                <a href="tel:+421905583407">
                   <Phone className="mr-2 w-4 h-4" />
                   Zavolať teraz
                 </a>

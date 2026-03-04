@@ -59,10 +59,10 @@ export function FAQSection() {
                 Náš tím je tu pre vás. Kontaktujte nás a radi vám pomôžeme.
               </p>
               <a 
-                href="tel:+421902123456" 
+                href="tel:+421905583407" 
                 className="inline-flex items-center text-primary hover:text-primary/80 font-medium transition-colors"
               >
-                +421 902 123 456
+                +421 905 583 407
               </a>
             </div>
           </div>

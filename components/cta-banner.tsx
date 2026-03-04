@@ -54,7 +54,7 @@ export function CTABanner() {
               size="lg"
               className="w-full sm:w-auto border-primary-foreground/30 text-primary-foreground hover:bg-primary-foreground/10 px-6 py-5 sm:px-8 sm:py-6 text-base touch-manipulation min-h-[48px]"
             >
-              <a href="tel:+421902123456">
+              <a href="tel:+421905583407">
                 <Phone className="mr-2 w-4 h-4" />
                 Zavolať teraz
               </a>

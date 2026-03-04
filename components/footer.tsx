@@ -9,7 +9,7 @@ const footerLinks = {
     { label: "Odvoz odpadu", href: "#sluzby" },
   ],
   spolocnost: [
-    { label: "O nás", href: "#preco-my" },
+    { label: "O nás", href: "#o-nas" },
     { label: "Kontakt", href: "#kontakt" },
   ],
 }
@@ -83,11 +83,8 @@ export function Footer() {
             © {new Date().getFullYear()} AMG Express Cargo. Všetky práva vyhradené.
           </p>
           <div className="flex flex-wrap items-center justify-center md:justify-end gap-4 sm:gap-6 order-1 md:order-2">
-            <Link href="#" className="text-xs sm:text-sm text-muted-foreground hover:text-foreground transition-colors touch-manipulation py-1">
+            <Link href="/ochrana-osobnych-udajov" className="text-xs sm:text-sm text-muted-foreground hover:text-foreground transition-colors touch-manipulation py-1">
               Ochrana osobných údajov
-            </Link>
-            <Link href="#" className="text-xs sm:text-sm text-muted-foreground hover:text-foreground transition-colors touch-manipulation py-1">
-              Obchodné podmienky
             </Link>
           </div>
         </div>

@@ -6,9 +6,10 @@ import { Button } from "@/components/ui/button"
 import { Menu, X, Truck } from "lucide-react"
 
 const navLinks = [
+  { href: "#o-nas", label: "O nás" },
   { href: "#kalkulator", label: "Kalkulátor" },
   { href: "#sluzby", label: "Služby" },
-  { href: "#preco-my", label: "Prečo my" },
+  { href: "#preco-amg", label: "Prečo AMG" },
   { href: "#recenzie", label: "Recenzie" },
   { href: "#faq", label: "FAQ" },
   { href: "#kontakt", label: "Kontakt" },
