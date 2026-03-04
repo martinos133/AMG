@@ -172,6 +172,14 @@ html {
   scroll-behavior: smooth;
 }
 
+/* Improve touch targets and safe areas on mobile */
+@supports (padding: max(0px)) {
+  body {
+    padding-left: env(safe-area-inset-left, 0);
+    padding-right: env(safe-area-inset-right, 0);
+  }
+}
+
 /* Selection color */
 ::selection {
   background-color: oklch(0.65 0.2 30 / 0.3);

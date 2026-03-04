@@ -14,7 +14,7 @@ export function HeroSection() {
   }, [])
 
   return (
-    <section className="relative min-h-screen flex items-center justify-center overflow-hidden pt-20">
+    <section className="relative min-h-[100dvh] min-h-screen flex items-center justify-center overflow-hidden pt-14 sm:pt-16 lg:pt-20">
       {/* Background Image */}
       <div className="absolute inset-0">
         <Image
@@ -50,20 +50,20 @@ export function HeroSection() {
         <div className="max-w-5xl mx-auto text-center">
           {/* Badge */}
           <div 
-            className={`inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-card/80 backdrop-blur-sm border border-border mb-8 transition-all duration-700 ${
+            className={`inline-flex items-center gap-2 px-4 py-2 sm:px-5 sm:py-2.5 rounded-full bg-card/80 backdrop-blur-sm border border-border mb-6 sm:mb-8 transition-all duration-700 ${
               isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-4'
             }`}
           >
-            <span className="relative flex h-2 w-2">
+            <span className="relative flex h-2 w-2 shrink-0">
               <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-primary opacity-75"></span>
               <span className="relative inline-flex rounded-full h-2 w-2 bg-primary"></span>
             </span>
-            <span className="text-sm text-muted-foreground font-medium">Expresná doprava po celom Slovensku a EÚ</span>
+            <span className="text-xs sm:text-sm text-muted-foreground font-medium text-center">Expresná doprava po celom Slovensku a EÚ</span>
           </div>
 
           {/* Main Heading */}
           <h1 
-            className={`text-4xl md:text-6xl lg:text-7xl font-bold text-foreground mb-6 leading-tight text-balance transition-all duration-700 delay-100 ${
+            className={`text-3xl sm:text-4xl md:text-5xl lg:text-6xl xl:text-7xl font-bold text-foreground mb-4 sm:mb-6 leading-tight text-balance px-1 transition-all duration-700 delay-100 ${
               isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-4'
             }`}
             style={{ fontFamily: 'var(--font-display)' }}
@@ -80,7 +80,7 @@ export function HeroSection() {
 
           {/* Subheading */}
           <p 
-            className={`text-lg md:text-xl text-muted-foreground max-w-2xl mx-auto mb-10 leading-relaxed text-pretty transition-all duration-700 delay-200 ${
+            className={`text-base sm:text-lg md:text-xl text-muted-foreground max-w-2xl mx-auto mb-8 sm:mb-10 leading-relaxed text-pretty px-2 transition-all duration-700 delay-200 ${
               isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-4'
             }`}
           >
@@ -90,14 +90,14 @@ export function HeroSection() {
 
           {/* CTA Buttons */}
           <div 
-            className={`flex flex-col sm:flex-row items-center justify-center gap-4 mb-16 transition-all duration-700 delay-300 ${
+            className={`flex flex-col sm:flex-row items-center justify-center gap-3 sm:gap-4 mb-12 sm:mb-16 transition-all duration-700 delay-300 ${
               isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-4'
             }`}
           >
             <Button 
               asChild 
               size="lg" 
-              className="bg-primary hover:bg-primary/90 text-primary-foreground px-8 py-6 text-base group shadow-lg shadow-primary/20 hover:shadow-xl hover:shadow-primary/30 transition-all"
+              className="w-full sm:w-auto bg-primary hover:bg-primary/90 text-primary-foreground px-6 py-5 sm:px-8 sm:py-6 text-base group shadow-lg shadow-primary/20 hover:shadow-xl hover:shadow-primary/30 transition-all min-h-[48px] touch-manipulation"
             >
               <Link href="#kontakt">
                 Získať cenovú ponuku
@@ -108,7 +108,7 @@ export function HeroSection() {
               asChild 
               variant="outline" 
               size="lg" 
-              className="border-border bg-card/50 backdrop-blur-sm text-foreground hover:bg-card px-8 py-6 text-base"
+              className="w-full sm:w-auto border-border bg-card/50 backdrop-blur-sm text-foreground hover:bg-card px-6 py-5 sm:px-8 sm:py-6 text-base min-h-[48px] touch-manipulation"
             >
               <Link href="#kalkulator">
                 <Play className="mr-2 w-4 h-4 fill-current" />
@@ -119,7 +119,7 @@ export function HeroSection() {
 
           {/* Quick Info Cards */}
           <div 
-            className={`grid grid-cols-1 md:grid-cols-3 gap-4 max-w-3xl mx-auto transition-all duration-700 delay-400 ${
+            className={`grid grid-cols-1 sm:grid-cols-3 gap-3 sm:gap-4 max-w-3xl mx-auto px-2 transition-all duration-700 delay-400 ${
               isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-4'
             }`}
           >
@@ -130,12 +130,12 @@ export function HeroSection() {
             ].map((item, index) => (
               <div 
                 key={index}
-                className="flex items-center justify-center gap-3 p-5 rounded-2xl bg-card/60 backdrop-blur-sm border border-border hover:border-primary/30 hover:bg-card/80 transition-all duration-300 group"
+                className="flex items-center justify-center gap-2 sm:gap-3 p-4 sm:p-5 rounded-2xl bg-card/60 backdrop-blur-sm border border-border hover:border-primary/30 hover:bg-card/80 transition-all duration-300 group"
               >
-                <div className="w-10 h-10 rounded-xl bg-primary/10 flex items-center justify-center group-hover:bg-primary/20 transition-colors">
-                  <item.icon className="w-5 h-5 text-primary" />
+                <div className="w-9 h-9 sm:w-10 sm:h-10 rounded-xl bg-primary/10 flex items-center justify-center shrink-0 group-hover:bg-primary/20 transition-colors">
+                  <item.icon className="w-4 h-4 sm:w-5 sm:h-5 text-primary" />
                 </div>
-                <span className="text-sm font-medium text-foreground">{item.text}</span>
+                <span className="text-xs sm:text-sm font-medium text-foreground">{item.text}</span>
               </div>
             ))}
           </div>
@@ -143,13 +143,13 @@ export function HeroSection() {
       </div>
 
       {/* Bottom gradient fade */}
-      <div className="absolute bottom-0 left-0 right-0 h-40 bg-gradient-to-t from-background via-background/80 to-transparent" />
+      <div className="absolute bottom-0 left-0 right-0 h-24 sm:h-40 bg-gradient-to-t from-background via-background/80 to-transparent" />
       
-      {/* Scroll indicator */}
-      <div className="absolute bottom-8 left-1/2 -translate-x-1/2 flex flex-col items-center gap-2">
-        <span className="text-xs text-muted-foreground uppercase tracking-wider">Scroll</span>
-        <div className="w-6 h-10 rounded-full border-2 border-muted-foreground/30 flex items-start justify-center p-1">
-          <div className="w-1.5 h-2.5 bg-primary rounded-full animate-bounce" />
+      {/* Scroll indicator - visible from sm */}
+      <div className="absolute bottom-4 sm:bottom-8 left-1/2 -translate-x-1/2 hidden sm:flex flex-col items-center gap-1.5 sm:gap-2">
+        <span className="text-[10px] sm:text-xs text-muted-foreground uppercase tracking-wider">Scroll</span>
+        <div className="w-5 h-8 sm:w-6 sm:h-10 rounded-full border-2 border-muted-foreground/30 flex items-start justify-center p-1">
+          <div className="w-1 h-2 sm:w-1.5 sm:h-2.5 bg-primary rounded-full animate-bounce" />
         </div>
       </div>
     </section>

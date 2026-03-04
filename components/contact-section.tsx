@@ -59,29 +59,29 @@ export function ContactSection() {
   }
 
   return (
-    <section id="kontakt" className="py-24 scroll-mt-20 bg-muted/30">
-      <div className="container mx-auto px-4 lg:px-8">
-        <div className="text-center max-w-2xl mx-auto mb-16">
+    <section id="kontakt" className="py-12 sm:py-16 lg:py-24 scroll-mt-20 bg-muted/30">
+      <div className="container mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="text-center max-w-2xl mx-auto mb-10 sm:mb-12 lg:mb-16">
           <span className="text-primary text-sm font-medium uppercase tracking-wider">
             Kontakt
           </span>
           <h2
-            className="text-3xl md:text-4xl font-bold text-foreground mt-4 mb-6"
+            className="text-2xl sm:text-3xl md:text-4xl font-bold text-foreground mt-3 sm:mt-4 mb-4 sm:mb-6 px-1"
             style={{ fontFamily: "var(--font-display)" }}
           >
             Potrebujete cenovú ponuku?
           </h2>
-          <p className="text-muted-foreground leading-relaxed">
+          <p className="text-muted-foreground leading-relaxed text-sm sm:text-base px-2">
             Kontaktujte nás a my vám pripravíme individuálnu ponuku na mieru
             vašim potrebám.
           </p>
         </div>
 
-        <div className="grid lg:grid-cols-2 gap-10 xl:gap-16 max-w-6xl mx-auto mb-16">
+        <div className="grid lg:grid-cols-2 gap-8 sm:gap-10 xl:gap-16 max-w-6xl mx-auto mb-10 sm:mb-12 lg:mb-16">
           {/* Contact Form */}
-          <div className="p-8 md:p-10 rounded-2xl bg-card border border-border shadow-sm">
+          <div className="p-5 sm:p-6 md:p-8 lg:p-10 rounded-2xl bg-card border border-border shadow-sm">
             <h3
-              className="text-xl font-semibold text-foreground mb-6"
+              className="text-lg sm:text-xl font-semibold text-foreground mb-5 sm:mb-6"
               style={{ fontFamily: "var(--font-display)" }}
             >
               Napíšte nám
@@ -114,7 +114,7 @@ export function ContactSection() {
                       setFormData({ ...formData, name: e.target.value })
                     }
                     required
-                    className="h-12 bg-background/50 border-border focus-visible:ring-2 focus-visible:ring-primary/20 rounded-xl"
+                    className="h-11 sm:h-12 bg-background/50 border-border focus-visible:ring-2 focus-visible:ring-primary/20 rounded-xl text-base"
                   />
                 </div>
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
@@ -131,7 +131,7 @@ export function ContactSection() {
                         setFormData({ ...formData, email: e.target.value })
                       }
                       required
-                      className="h-12 bg-background/50 border-border focus-visible:ring-2 focus-visible:ring-primary/20 rounded-xl"
+                      className="h-11 sm:h-12 bg-background/50 border-border focus-visible:ring-2 focus-visible:ring-primary/20 rounded-xl text-base"
                     />
                   </div>
                   <div className="space-y-2">
@@ -146,7 +146,7 @@ export function ContactSection() {
                       onChange={(e) =>
                         setFormData({ ...formData, phone: e.target.value })
                       }
-                      className="h-12 bg-background/50 border-border focus-visible:ring-2 focus-visible:ring-primary/20 rounded-xl"
+                      className="h-11 sm:h-12 bg-background/50 border-border focus-visible:ring-2 focus-visible:ring-primary/20 rounded-xl text-base"
                     />
                   </div>
                 </div>
@@ -162,7 +162,7 @@ export function ContactSection() {
                     onChange={(e) =>
                       setFormData({ ...formData, subject: e.target.value })
                     }
-                    className="h-12 bg-background/50 border-border focus-visible:ring-2 focus-visible:ring-primary/20 rounded-xl"
+                    className="h-11 sm:h-12 bg-background/50 border-border focus-visible:ring-2 focus-visible:ring-primary/20 rounded-xl text-base"
                   />
                 </div>
                 <div className="space-y-2">
@@ -178,13 +178,13 @@ export function ContactSection() {
                     }
                     required
                     rows={5}
-                    className="bg-background/50 border-border focus-visible:ring-2 focus-visible:ring-primary/20 rounded-xl resize-none min-h-[120px]"
+                    className="bg-background/50 border-border focus-visible:ring-2 focus-visible:ring-primary/20 rounded-xl resize-none min-h-[120px] text-base py-3"
                   />
                 </div>
                 <Button
                   type="submit"
                   size="lg"
-                  className="w-full h-12 rounded-xl bg-primary hover:bg-primary/90 text-primary-foreground font-medium shadow-sm"
+                  className="w-full h-11 sm:h-12 rounded-xl bg-primary hover:bg-primary/90 text-primary-foreground font-medium shadow-sm touch-manipulation"
                   disabled={isSubmitting}
                 >
                   {isSubmitting ? (
@@ -203,12 +203,12 @@ export function ContactSection() {
           {/* Contact Info + CTA */}
           <div className="flex flex-col">
             <h3
-              className="text-xl font-semibold text-foreground mb-8"
+              className="text-lg sm:text-xl font-semibold text-foreground mb-6 sm:mb-8"
               style={{ fontFamily: "var(--font-display)" }}
             >
               Kontaktné údaje
             </h3>
-            <div className="space-y-6">
+            <div className="space-y-5 sm:space-y-6">
               {contactInfo.map((info, index) => (
                 <div key={index} className="flex items-start gap-4">
                   <div className="w-12 h-12 rounded-xl bg-primary/10 flex items-center justify-center shrink-0">
@@ -223,7 +223,7 @@ export function ContactSection() {
                         href={info.href}
                         target={info.href.startsWith("http") ? "_blank" : undefined}
                         rel={info.href.startsWith("http") ? "noopener noreferrer" : undefined}
-                        className="text-foreground hover:text-primary transition-colors font-medium break-words"
+                        className="text-foreground hover:text-primary transition-colors font-medium break-words text-sm sm:text-base"
                       >
                         {info.value}
                       </a>
@@ -234,18 +234,18 @@ export function ContactSection() {
                 </div>
               ))}
             </div>
-            <div className="mt-10 p-6 rounded-2xl bg-primary/10 border border-primary/20">
-              <p className="text-foreground font-medium mb-2">
+            <div className="mt-8 sm:mt-10 p-4 sm:p-6 rounded-2xl bg-primary/10 border border-primary/20">
+              <p className="text-foreground font-medium mb-2 text-sm sm:text-base">
                 Potrebujete expresnú prepravu?
               </p>
-              <p className="text-muted-foreground text-sm mb-4">
+              <p className="text-muted-foreground text-xs sm:text-sm mb-4">
                 Zavolajte nám priamo a vybavíme vašu požiadavku ihneď.
               </p>
               <Button
                 asChild
                 variant="outline"
                 size="lg"
-                className="rounded-xl border-primary text-primary hover:bg-primary hover:text-primary-foreground"
+                className="rounded-xl border-primary text-primary hover:bg-primary hover:text-primary-foreground w-full sm:w-auto touch-manipulation min-h-[44px]"
               >
                 <a href="tel:+421905123456">
                   <Phone className="mr-2 w-4 h-4" />
@@ -259,12 +259,12 @@ export function ContactSection() {
         {/* Map */}
         <div className="max-w-6xl mx-auto">
           <h3
-            className="text-lg font-semibold text-foreground mb-4"
+            className="text-base sm:text-lg font-semibold text-foreground mb-3 sm:mb-4"
             style={{ fontFamily: "var(--font-display)" }}
           >
             Kde nás nájdete
           </h3>
-          <div className="rounded-2xl overflow-hidden border border-border shadow-sm bg-card">
+          <div className="rounded-xl sm:rounded-2xl overflow-hidden border border-border shadow-sm bg-card -mx-4 sm:mx-0">
             <iframe
               src={MAP_EMBED_URL}
               width="100%"
@@ -274,7 +274,7 @@ export function ContactSection() {
               loading="lazy"
               referrerPolicy="no-referrer-when-downgrade"
               title="Poloha AMG – Karpatské námestie 10 A, Bratislava"
-              className="w-full min-h-[320px] md:min-h-[400px]"
+              className="w-full min-h-[260px] sm:min-h-[320px] md:min-h-[400px]"
             />
           </div>
         </div>
